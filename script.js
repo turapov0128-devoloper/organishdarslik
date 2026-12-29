@@ -1,0 +1,1 @@
+let qoq = document.querySelector(".log")
